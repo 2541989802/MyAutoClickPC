@@ -1,0 +1,132 @@
+{
+  "state_name": "ShipRetire",
+  "click_areas": [
+    {
+      "id": 1,
+      "coords": [
+        0.5057,
+        0.8998,
+        0.6187,
+        0.9545
+      ],
+      "description": "1",
+      "next_state": "1",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 2,
+      "coords": [
+        0.8397,
+        0.8998,
+        0.9609,
+        0.9599
+      ],
+      "description": "2",
+      "next_state": "2",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 3,
+      "coords": [
+        0.7297,
+        0.8652,
+        0.8499,
+        0.9326
+      ],
+      "description": "3",
+      "next_state": "3",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 4,
+      "coords": [
+        0.555,
+        0.6685,
+        0.6783,
+        0.7322
+      ],
+      "description": "4",
+      "next_state": "4",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 5,
+      "coords": [
+        0.2384,
+        0.1913,
+        0.8273,
+        0.8051
+      ],
+      "description": "5",
+      "next_state": "5",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 6,
+      "coords": [
+        0.7585,
+        0.8051,
+        0.8756,
+        0.8634
+      ],
+      "description": "6",
+      "next_state": "6",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 7,
+      "coords": [
+        0.5704,
+        0.7596,
+        0.6855,
+        0.8197
+      ],
+      "description": "7",
+      "next_state": "7",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 8,
+      "coords": [
+        0.1624,
+        0.0984,
+        0.9198,
+        0.8743
+      ],
+      "description": "8",
+      "next_state": "8",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 9,
+      "coords": [
+        0.0206,
+        0.0437,
+        0.0699,
+        0.1075
+      ],
+      "description": "9",
+      "next_state": "9",
+      "click_type": "single",
+      "confidence": 0.7
+    }
+  ],
+  "random_click": false,
+  "random_click_box": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+  ],
+  "click_delay": 1,
+  "max_wait_time": 60000.0,
+  "retry_count": 5
+}

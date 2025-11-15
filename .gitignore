@@ -1,0 +1,6 @@
+screenshots/
+visualizations/
+.venv/
+*.pyc
+**/__pycache__/
+sample_states/

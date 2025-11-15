@@ -1,0 +1,38 @@
+{
+  "state_name": "FilledHarb",
+  "click_areas": [
+    {
+      "coords": [
+        0.27,
+        0.67,
+        0.4,
+        0.75
+      ],
+      "next_state": "MainMenu",
+      "description": "T4-6关卡页面",
+      "click_type": "single",
+      "confidence": 0.7
+    },{
+      "coords": [
+        0.6,
+        0.67,
+        0.75,
+        0.75
+      ],
+      "next_state": "MainMenu",
+      "description": "T4-6关卡页面",
+      "click_type": "single",
+      "confidence": 0.7
+    }
+  ],
+  "random_click": false,
+  "random_click_box": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+  ],
+  "click_delay": 1,
+  "max_wait_time": 60000.0,
+  "retry_count": 5
+}

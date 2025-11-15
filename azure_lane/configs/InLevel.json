@@ -1,0 +1,14 @@
+{
+  "state_name": "InLevel",
+  "click_areas": [],
+  "random_click": false,
+  "random_click_box": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+  ],
+  "click_delay": 1,
+  "max_wait_time": 60000.0,
+  "retry_count": 5
+}

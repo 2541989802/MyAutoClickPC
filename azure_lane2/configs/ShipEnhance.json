@@ -1,0 +1,107 @@
+{
+  "state_name": "ShipEnhance",
+  "click_areas": [
+    {
+      "id": 1,
+      "coords": [
+        0.7531,
+        0.8449,
+        0.8453,
+        0.8869
+      ],
+      "description": "1",
+      "next_state": "1",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 2,
+      "coords": [
+        0.8822,
+        0.8449,
+        0.9744,
+        0.8905
+      ],
+      "description": "2",
+      "next_state": "2",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 3,
+      "coords": [
+        0.751,
+        0.7993,
+        0.8863,
+        0.8759
+      ],
+      "description": "3",
+      "next_state": "3",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 4,
+      "coords": [
+        0.5615,
+        0.7536,
+        0.6977,
+        0.8394
+      ],
+      "description": "4",
+      "next_state": "4",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 5,
+      "coords": [
+        0.0881,
+        0.0931,
+        0.9426,
+        0.9361
+      ],
+      "description": "5",
+      "next_state": "5",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 6,
+      "coords": [
+        0.0082,
+        0.0201,
+        0.0799,
+        0.1241
+      ],
+      "description": "6",
+      "next_state": "6",
+      "click_type": "single",
+      "confidence": 0.7
+    },
+    {
+      "id": 7,
+      "coords": [
+        0.0102,
+        0.0201,
+        0.085,
+        0.1387
+      ],
+      "description": "7",
+      "next_state": "7",
+      "click_type": "single",
+      "confidence": 0.7
+    }
+  ],
+  "click_area_order": "sequence",
+  "random_click": false,
+  "random_click_box": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+  ],
+  "click_delay": 1,
+  "max_wait_time": 60000.0,
+  "retry_count": 5
+}

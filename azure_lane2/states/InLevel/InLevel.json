@@ -1,0 +1,28 @@
+{
+  "state_name": "InLevel",
+  "click_areas": [
+    {
+      "id": 1,
+      "coords": [
+        0.9251,
+        0.7467,
+        0.9936,
+        0.7786
+      ],
+      "description": "1",
+      "next_state": "1",
+      "click_type": "single",
+      "confidence": 0.7
+    }
+  ],
+  "random_click": false,
+  "random_click_box": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+  ],
+  "click_delay": 1,
+  "max_wait_time": 60000.0,
+  "retry_count": 5
+}

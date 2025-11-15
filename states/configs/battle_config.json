@@ -1,0 +1,48 @@
+{
+  "state_name": "Battle",
+  "click_areas": [
+    {
+      "coords": [
+        0.05,
+        0.757,
+        0.2,
+        0.871
+      ],
+      "next_state": "AttackAction"
+    },
+    {
+      "coords": [
+        0.25,
+        0.757,
+        0.4,
+        0.871
+      ],
+      "next_state": "DefendAction"
+    },
+    {
+      "coords": [
+        0.45,
+        0.757,
+        0.6,
+        0.871
+      ],
+      "next_state": "UseItem"
+    },
+    {
+      "coords": [
+        0.65,
+        0.757,
+        0.8,
+        0.871
+      ],
+      "next_state": "TryEscape"
+    }
+  ],
+  "random_click": true,
+  "random_click_box": [
+    0.1,
+    0.1,
+    0.9,
+    0.6
+  ]
+}

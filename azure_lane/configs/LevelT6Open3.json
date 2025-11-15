@@ -1,0 +1,27 @@
+{
+  "state_name": "LevelT6Open3",
+  "click_areas": [
+    {
+      "coords": [
+        0.6,
+        0.65,
+        0.7,
+        0.7
+      ],
+      "next_state": "MainMenu",
+      "description": "T4-6关卡页面",
+      "click_type": "single",
+      "confidence": 0.7
+    }
+  ],
+  "random_click": false,
+  "random_click_box": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+  ],
+  "click_delay": 1,
+  "max_wait_time": 60000.0,
+  "retry_count": 5
+}

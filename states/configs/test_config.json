@@ -1,0 +1,48 @@
+{
+  "state_name": "MainMenu",
+  "click_areas": [
+    {
+      "coords": [
+        0.1,
+        0.25,
+        0.4,
+        0.35
+      ],
+      "next_state": "NewGame"
+    },
+    {
+      "coords": [
+        0.1,
+        0.417,
+        0.4,
+        0.517
+      ],
+      "next_state": "LoadGame"
+    },
+    {
+      "coords": [
+        0.1,
+        0.583,
+        0.4,
+        0.683
+      ],
+      "next_state": "Settings"
+    },
+    {
+      "coords": [
+        0.1,
+        0.75,
+        0.4,
+        0.85
+      ],
+      "next_state": "Exit"
+    }
+  ],
+  "random_click": true,
+  "random_click_box": [
+    0.6,
+    0.167,
+    0.9,
+    0.833
+  ]
+}
